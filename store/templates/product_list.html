@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="product-grid">
+
+{% for product in products %}
+
+<div class="product-card">
+
+<img src="{{ product.image.url }}" class="product-img">
+
+<h3>{{ product.name }}</h3>
+
+<p class="price">$ {{ product.price }}</p>
+
+<a href="/add_to_cart/{{product.id}}/" class="cart-btn">
+
+Add to Cart
+
+</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

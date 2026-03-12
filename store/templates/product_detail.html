@@ -1,0 +1,9 @@
+<h3>Ratings</h3>
+
+{% for review in product.review_set.all %}
+
+<p>⭐ {{ review.rating }}/5</p>
+
+<p>{{ review.comment }}</p>
+
+{% endfor %}

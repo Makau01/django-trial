@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Checkout</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<input type="text" name="address" placeholder="Shipping address">
+
+<button class="checkout-btn">Place Order</button>
+
+</form>
+
+{% endblock %}
